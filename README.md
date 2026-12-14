@@ -1,0 +1,2 @@
+# LeaveWise
+Smart Leave Planner
